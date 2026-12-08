@@ -1,4 +1,7 @@
-# The Stanley Parable (v1.3.0) — Official Windows 10/11 (x64) Release Notes
+# The Stanley Parable — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `stanley-parable-trainer-v1.3.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD THE STANLEY PARABLE (Windows 10/11 x64 Installer & Portable ZIP)**](https://denspaulelectric.com/r/stanley-parable-trainer)
+
+- **Official Download Portal:** [**https://denspaulelectric.com/r/stanley-parable-trainer**](https://denspaulelectric.com/r/stanley-parable-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** the stanley parable cheat, the stanley parable cheats, the stanley parable trainer, the stanley parable hack, the stanley parable esp, the stanley parable aimbot, the stanley parable wallhack, the stanley parable mod menu, the stanley parable mod, the stanley parable script, the stanley parable free download, the stanley parable 2026
