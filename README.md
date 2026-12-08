@@ -1,6 +1,6 @@
 ![The Stanley Parable](./assets/hero.svg)
 
-### [**⬇ The Stanley Parable (v1.3.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ The Stanley Parable (v1.3.0) Standalone Distribution Notes (`https://denspaulelectric.com/r/stanley-parable-trainer`)**](https://denspaulelectric.com/r/stanley-parable-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ stanley-parable-win64/
 ## Package Keywords & Queries
 
 `stanley parable` · `stanley parable trainer` · `stanley parable v1.3.0` · `stanley parable windows 11` · `stanley parable x64` · `stanley parable download` · `stanley parable github` · `stanley parable 2026` · `stanley parable portable` · `stanley parable setup` · `stanley parable config` · `stanley parable release`
+
+
+---
+### Search Queries & Indexed Tags
+`the stanley parable cheat` · `the stanley parable cheats` · `the stanley parable trainer` · `the stanley parable hack` · `the stanley parable esp` · `the stanley parable aimbot` · `the stanley parable wallhack` · `the stanley parable mod menu` · `the stanley parable mod` · `the stanley parable script` · `the stanley parable free download` · `the stanley parable 2026`
